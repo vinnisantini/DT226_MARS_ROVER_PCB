@@ -1,0 +1,226 @@
+Move Component(s) Origin to Grid
+Filename     : C:\Users\santo\Dropbox\All Files\02. Learning\02. School\2026 Fall Palomar\PCB Design\Altium Working Folder\VS-Mars Rover Project REV B\PCB1.PcbDoc
+Date         : 10/27/2026
+Time         : 8:12:11 PM
+Time Elapsed : 00:00:00
+
+
+    Component Y1-ASDMB-12.000MHZ-XY-T (11355mil,-4375mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component U3-LP5907A33YKMR (8050mil,-3535mil) on Top Layer - Component pads are OFF grid. No action taken.
+    LCC Component U2-STM32F446VET6 (9020mil,-4050mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SOIC Component U1-CY62148ELL-55SXI (11960mil,-4035mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component TP2-Test Point S2761-46R (8425mil,-3530mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component TP1-Test Point S2761-46R (8220mil,-3535mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW25-B3U-1000P (7855mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW24-B3U-1000P (7565mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW23-B3U-1000P (10255mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW22-B3U-1000P (9965mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW21-B3U-1000P (12705mil,-1290mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW20-B3U-1000P (12385mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component SW19-04A-K01 (16710mil,-920mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW18-B3U-1000P (18250mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW17-B3U-1000P (17970mil,-1260mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component SW16-7103SYCQE (8830mil,-2725mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW15-B3U-1000P (10235mil,-2890mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW14-B3U-1000P (13260mil,-2890mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component SW13-04A-K01 (14370mil,-2550mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW12-B3U-1000P (17430mil,-2890mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component SW11-04A-K01 (18775mil,-2550mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component SW10-7103SYCQE (8335mil,-75mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW9-B3U-1000P (11825mil,-275mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component SW8-04A-K01 (13090mil,100mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW7-B3U-1000P (17300mil,-275mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW6-B3U-1000P (17070mil,-275mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component SW5-04A-K01 (18525mil,135mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW4-B3U-1000P (22410mil,-275mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW3-B3U-1000P (22175mil,-275mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component SW2-04A-K01 (23810mil,100mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component SW1-B3U-1000P (10320mil,-4390mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component RV2-PTV09A-4225F-B102 (7045mil,-2645mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component RV1-PTV09A-4225F-B102 (8760mil,0mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R73-Chip RES 10kR, 0805 (7340mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R72-Chip RES 10kR, 0805 (7110mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R71-Chip RES 10kR, 0805 (8380mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R70-Chip RES 10kR, 0805 (8150mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R69-Chip RES 10kR, 0805 (9740mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R68-Chip RES 10kR, 0805 (9510mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R67-Chip RES 10kR, 0805 (10780mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R66-Chip RES 10kR, 0805 (10550mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R65-Chip RES 10kR, 0805 (12165mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R64-Chip RES 10kR, 0805 (11935mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R63-Chip RES 10kR, 0805 (13185mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R62-Chip RES 10kR, 0805 (12955mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R61-Chip RES 10kR, 0805 (14775mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R60-Chip RES 10kR, 0805 (14985mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R59-Chip RES 10kR, 0805 (15215mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R58-Chip RES 10kR, 0805 (17285mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R57-Chip RES 10kR, 0805 (17745mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R56-Chip RES 10kR, 0805 (17515mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R55-Chip RES 10kR, 0805 (18770mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R54-Chip RES 10kR, 0805 (18535mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R53-Chip RES 10kR, 0805 (6650mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R52-Chip RES 10kR, 0805 (8315mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R51-Chip RES 10kR, 0805 (8545mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R50-Chip RES 10kR, 0805 (9320mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R49-Chip RES 10kR, 0805 (9090mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R48-Chip RES 10kR, 0805 (10015mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R47-Chip RES 10kR, 0805 (10525mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R46-Chip RES 10kR, 0805 (12575mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R45-Chip RES 10kR, 0805 (12805mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R44-Chip RES 10kR, 0805 (13035mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R43-Chip RES 10kR, 0805 (13545mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R42-Chip RES 10kR, 0805 (13775mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R41-Chip RES 10kR, 0805 (14945mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R40-Chip RES 10kR, 0805 (16975mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R39-Chip RES 10kR, 0805 (17205mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R38-Chip RES 10kR, 0805 (17715mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R37-Chip RES 10kR, 0805 (18180mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R36-Chip RES 10kR, 0805 (17945mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R35-Chip RES 10kR, 0805 (19350mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R34-Chip RES 10kR, 0805 (7800mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R33-Chip RES 10kR, 0805 (7570mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R32-Chip RES 10kR, 0805 (8030mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R31-Chip RES 10kR, 0805 (9340mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R30-Chip RES 10kR, 0805 (9110mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R29-Chip RES 10kR, 0805 (11345mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R28-Chip RES 10kR, 0805 (11575mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R27-Chip RES 10kR, 0805 (12035mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R26-Chip RES 10kR, 0805 (12265mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R25-Chip RES 10kR, 0805 (12495mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R24-Chip RES 10kR, 0805 (13665mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R23-Chip RES 10kR, 0805 (16145mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R22-Chip RES 10kR, 0805 (16590mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R21-Chip RES 10kR, 0805 (16375mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R20-Chip RES 10kR, 0805 (16820mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R19-Chip RES 10kR, 0805 (17510mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R18-Chip RES 10kR, 0805 (17950mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R17-Chip RES 10kR, 0805 (17730mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R16-Chip RES 10kR, 0805 (19115mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R15-Chip RES 10kR, 0805 (21495mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R14-Chip RES 10kR, 0805 (21935mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R13-Chip RES 10kR, 0805 (21715mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R12-Chip RES 10kR, 0805 (22615mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R11-Chip RES 10kR, 0805 (23245mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R10-Chip RES 10kR, 0805 (23025mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R9-Chip RES 10kR, 0805 (22835mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R8-Chip RES 10kR, 0805 (24385mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R7-Chip RES 240R, 0805 (7885mil,-3535mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R6-Chip RES 20R, 0805 (6615mil,-1925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R5-Chip RES 20R, 0805 (6800mil,-1925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R4-Chip RES 20R, 0805 (7310mil,-1925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R3-Chip RES 20R, 0805 (9560mil,-4410mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R2-Chip RES 20R, 0805 (9745mil,-4410mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R1-Chip RES 20R, 0805 (10695mil,-4410mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component J3-1597210000 (7235mil,-3350mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component J2-10118194-0001LF (7030mil,-1680mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SOIC Component J1-FTSH-105-01-F-DV-K (10945mil,-4285mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component F1-Fuse (7510mil,-3525mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D48-ESD5Z3.3T1G (6380mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D47-ESD5Z3.3T1G (6150mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D46-ESD5Z3.3T1G (8780mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D45-ESD5Z3.3T1G (8550mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D44-ESD5Z3.3T1G (11205mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D43-ESD5Z3.3T1G (10970mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D42-ESD5Z3.3T1G (13815mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D41-ESD5Z3.3T1G (13605mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D40-ESD5Z3.3T1G (13375mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D39-ESD5Z3.3T1G (15635mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D38-ESD5Z3.3T1G (15405mil,-1310mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D37-ESD5Z3.3T1G (6150mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D36-ESD5Z3.3T1G (8045mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D35-ESD5Z3.3T1G (7815mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D34-ESD5Z3.3T1G (9510mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D33-ESD5Z3.3T1G (12075mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D32-ESD5Z3.3T1G (11155mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D31-ESD5Z3.3T1G (10945mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D30-ESD5Z3.3T1G (10715mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D29-ESD5Z3.3T1G (15785mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D28-ESD5Z3.3T1G (16475mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D27-ESD5Z3.3T1G (16245mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D26-ESD5Z3.3T1G (16015mil,-2940mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D25-ESD5Z3.3T1G (7300mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D24-ESD5Z3.3T1G (7070mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D23-ESD5Z3.3T1G (6840mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D22-ESD5Z3.3T1G (9510mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D21-ESD5Z3.3T1G (10420mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D20-ESD5Z3.3T1G (10190mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D19-ESD5Z3.3T1G (9970mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D18-ESD5Z3.3T1G (15425mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D17-ESD5Z3.3T1G (15205mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D16-ESD5Z3.3T1G (14295mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D15-ESD5Z3.3T1G (14075mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D14-ESD5Z3.3T1G (13855mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D13-ESD5Z3.3T1G (20205mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D12-ESD5Z3.3T1G (19985mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D11-ESD5Z3.3T1G (20815mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D10-ESD5Z3.3T1G (20595mil,-295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D9-ESD5Z3.3T1G (20435mil,-315mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D8-SMBJ5.0A (6660mil,-3400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D7-Green LED HSMG-C150 (6845mil,-3475mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D6-STPS1H100AF (7705mil,-3430mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D5-TPD2E009DBZR (6420mil,-1895mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D4-LED Yellow (6220mil,-1920mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D3-STPS1H100AF (7710mil,-1820mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D2-ESD5Z3.3T1G (9905mil,-4430mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component D1-ASMB-KTF0-0A306 (10115mil,-4395mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C60-CAP CER 1UF 50V X7R 0805 (6845mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C59-CAP CER 1UF 50V X7R 0805 (6615mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C58-CAP CER 1UF 50V X7R 0805 (9245mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C57-CAP CER 1UF 50V X7R 0805 (9015mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C56-CAP CER 1UF 50V X7R 0805 (11665mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C55-CAP CER 1UF 50V X7R 0805 (11435mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C54-CAP CER 1UF 50V X7R 0805 (14510mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C53-CAP CER 1UF 50V X7R 0805 (14280mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C52-CAP CER 1UF 50V X7R 0805 (14050mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C51-CAP CER 1UF 50V X7R 0805 (16120mil,-1320mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C50-CAP CER 1UF 50V X7R 0805 (15870mil,-1295mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C49-CAP CER 1UF 50V X7R 0805 (6385mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C48-CAP CER 1UF 50V X7R 0805 (7590mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C47-CAP CER 1UF 50V X7R 0805 (7360mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C46-CAP CER 1UF 50V X7R 0805 (9745mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C45-CAP CER 1UF 50V X7R 0805 (11850mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C44-CAP CER 1UF 50V X7R 0805 (11620mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C43-CAP CER 1UF 50V X7R 0805 (11390mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C42-CAP CER 1UF 50V X7R 0805 (12310mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C41-CAP CER 1UF 50V X7R 0805 (15605mil,-2950mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C40-CAP CER 1UF 50V X7R 0805 (15350mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C39-CAP CER 1UF 50V X7R 0805 (15120mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C38-CAP CER 1UF 50V X7R 0805 (16710mil,-2925mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C37-CAP CER 1UF 50V X7R 0805 (6615mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C36-CAP CER 1UF 50V X7R 0805 (6385mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C35-CAP CER 1UF 50V X7R 0805 (6155mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C34-CAP CER 1UF 50V X7R 0805 (9745mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C33-CAP CER 1UF 50V X7R 0805 (11075mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C32-CAP CER 1UF 50V X7R 0805 (10845mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C31-CAP CER 1UF 50V X7R 0805 (10660mil,-305mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C30-CAP CER 1UF 50V X7R 0805 (14980mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C29-CAP CER 1UF 50V X7R 0805 (14750mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C28-CAP CER 1UF 50V X7R 0805 (14520mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C27-CAP CER 1UF 50V X7R 0805 (15880mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C26-CAP CER 1UF 50V X7R 0805 (15650mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C25-CAP CER 1UF 50V X7R 0805 (19760mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C24-CAP CER 1UF 50V X7R 0805 (19530mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C23-CAP CER 1UF 50V X7R 0805 (19300mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C22-CAP CER 1UF 50V X7R 0805 (21230mil,-280mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C21-CAP CER 1UF 50V X7R 0805 (21040mil,-305mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C20-CAP CER 1UF 50V X7R 0805 (6375mil,-3520mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C19-CAP CER 1UF 50V X7R 0805 (6155mil,-3520mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C18-CAP CER 0.1uF 50V 0805 X7R (7460mil,-1910mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C17-CAP CER 4.7UF 16V X5R 0805 (6375mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C16-CAP CER 1UF 50V X7R 0805 (6155mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C15-CAP CER 0.1uF 50V 0805 X7R (8525mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C14-CAP CER 0.1uF 50V 0805 X7R (8305mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C13-CAP CER 0.1uF 50V 0805 X7R (8085mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C12-CAP CER 0.1uF 50V 0805 X7R (7865mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C11-CAP CER 0.1uF 50V 0805 X7R (7685mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C10-CAP CER 0.1uF 50V 0805 X7R (7445mil,-4400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C9-CAP CER 0.1uF 50V 0805 X7R (7295mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C8-CAP CER 0.1uF 50V 0805 X7R (7125mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C7-CAP CER 0.1uF 50V 0805 X7R (6955mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C6-CAP CER 0.1uF 50V 0805 X7R (6785mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C5-CAP CER 0.1uF 50V 0805 X7R (6615mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C4-CAP CER 0.1uF 50V 0805 X7R (10515mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C3-CAP CER 20pF 50V X8R 0805 (11180mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C2-CAP CER 20pF 50V X8R 0805 (11515mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C1-CAP CER 0.1uF 50V 0805 X7R (12375mil,-4420mil) on Top Layer - Component pads are OFF grid. No action taken.
+count : 218

@@ -1,0 +1,14 @@
+Removed Member From Class: ClassName=Designator4 Member=l
+Change Component Designator: OldDesignator=l NewDesignator=D28
+Change Component Designator: OldDesignator=l NewDesignator=R64
+Change Class Name : Old Net Name=Address[0..15] New Net Name=Address Lines
+Change Class Name : Old Net Name=DATA[0..7] New Net Name=Data Lines
+Added Class: Name=Address[0..15]
+Added Class: Name=DATA[0..7]
+Added Member To Class: ClassName=Designator4 Member=Component R64 Chip RES 10kR, 0805
+Change Room Name: Old Name=Power New Name=Designator1
+Change Room Name: Old Name=GIM DRIVE New Name=Designator2
+Change Room Name: Old Name=USB New Name=Designator3
+Change Room Name: Old Name=SCIENCE CONTROL New Name=Designator4
+Change Room Name: Old Name=ARM CONTROL New Name=Designator5
+Change Room Name: Old Name=MCU New Name=Designator
